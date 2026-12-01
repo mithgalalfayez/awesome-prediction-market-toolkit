@@ -436,6 +436,13 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
+- **[NullClear](https://nullclear.com)**: Non-custodial Polymarket whale copy-tax auditor, 2026 fee calculator, and EIP-712 pre-trade slippage/fee guardrail terminal.
+  - **Best for:** auditing Polymarket whale copy-tax impact and checking pre-trade fee and slippage guardrails.
+  - **Team:** not publicly listed.
+  - **Pricing:** free.
+  - **Phase:** live.
+  - **Added:** Dec 2026 · **Reviewed:** Dec 2026
+
 [↑ Back to top](#top)
 
 ---
