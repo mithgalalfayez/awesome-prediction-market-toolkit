@@ -436,7 +436,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
   - **Phase:** live.
   - **Added:** Nov 2026 · **Reviewed:** Nov 2026
 
-- **[NullClear](https://nullclear.com)**: Non-custodial Polymarket whale copy-tax auditor, 2026 fee calculator, and EIP-712 pre-trade slippage/fee guardrail terminal.
+- **[NullClear](https://nullclear.com)**: Free Polymarket wallet profitability and fee-drag analyzer, 2026 taker fee calculator, and non-custodial pre-trade risk checker. Analytics and paper mode require no wallet connection or signing; optional local risk checks enforce slippage, fee, and spend limits without storing private keys.
   - **Best for:** auditing Polymarket whale copy-tax impact and checking pre-trade fee and slippage guardrails.
   - **Team:** not publicly listed.
   - **Pricing:** free.
